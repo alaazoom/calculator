@@ -1,85 +1,30 @@
-![Task Manager Banner](mm1.jpg)
+# Calculator
 
-# Calculator App 🧮
+A Flutter calculator with two themes. The light and the dark calculator share the same logic and differ in layout and colour.
 
-A simple and modern **Calculator Application** built with **Flutter** that supports both **Dark Mode and Light Mode**. The app provides a smooth and clean user interface for performing basic mathematical operations.
+![Calculator, light and dark](mm1.jpg)
 
-## ✨ Features
+## Features
 
-* Basic arithmetic operations (Addition, Subtraction, Multiplication, Division).
-* Clean and simple UI design.
-* Support for **Dark Mode** and **Light Mode**.
-* Smooth and responsive user experience.
-* Fast and lightweight performance.
-* Easy-to-use button layout.
+- The four operations, percent, decimal and double zero, with AC and equals
+- A light and a dark calculator screen, switched with a toggle at the top of the screen
+- The expression shows above the result as you type
+- Sized with `flutter_screenutil` so the keypad holds its shape on different screens
 
-## 🎨 Theme Support
+## How it is built
 
-The application supports:
+    lib/
+    ├── main.dart
+    ├── screens/calculation.dart   # the calculation logic shared by both themes
+    └── screens/darkcal.dart       # the calculator screen and keypad
 
-* 🌞 Light Mode for a clear and bright interface.
-* 🌙 Dark Mode for comfortable night usage.
+## Stack
 
-## 🛠️ Technologies Used
+Flutter, Dart, `flutter_screenutil`, `smooth_gradient`, `animated_toggle_switch`.
 
-* **Flutter**
-* **Dart**
-* **Material Design**
-* **State Management (setState or theme switching logic)**
+## Running it
 
-## 📂 Project Structure
-
-```text id="calc1"
-lib/
-├── main.dart
-├── screens/
-│   └── calculator_screen.dart
-├── widgets/
-│   ├── button_widget.dart
-│   └── display_widget.dart
-└── theme/
-    └── theme_manager.dart
-```
-
-## 🚀 Getting Started
-
-1. Clone the repository:
-
-```bash id="calc2"
-git clone https://github.com/your-username/calculator-app.git
-```
-
-2. Navigate to the project folder:
-
-```bash id="calc3"
-cd calculator-app
-```
-
-3. Install dependencies:
-
-```bash id="calc4"
-flutter pub get
-```
-
-4. Run the app:
-
-```bash id="calc5"
-flutter run
-```
-
-## 🎯 Project Purpose
-
-This project was created to practice:
-
-* Building UI with Flutter.
-* Implementing Dark and Light themes.
-* Handling user input and basic calculations.
-* Designing clean and responsive interfaces.
-
-## 👨‍💻 Developer
-
-Developed by **Alaa**.
-
----
-
-⭐ If you like this project, feel free to give it a Star on GitHub.
+    git clone https://github.com/alaazoom/calculator.git
+    cd calculator
+    flutter pub get
+    flutter run
